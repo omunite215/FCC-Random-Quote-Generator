@@ -22,9 +22,9 @@ export function Main() {
 		refetch();
 	};
 
-	if (isPending || !data) return <Loading color={color} />;
-
 	if (error) return <ErrorToast error={error} />;
+
+	if (isPending || !data) return <Loading color={color} />;
 
 	return (
 		<main className={`d-flex flex-column min-vh-100 bg-${color}`}>

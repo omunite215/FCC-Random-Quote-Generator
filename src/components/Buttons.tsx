@@ -45,7 +45,7 @@ export const Tumblr: ButtonType = ({ quote, color }) => {
 	const shareOnTumblr = () => {
 		const encodedText = encodeURIComponent(quote);
 		const tumblrUrl = `https://www.tumblr.com/widgets/share/tool?posttype=text&content=${encodedText}`;
-		window.open(tumblrUrl, "_blank");
+		window.open(tumblrUrl, "_blank", "noopener,noreferrer");
 	};
 	return (
 		<Button

@@ -43,14 +43,12 @@
 
 ## About The Project
 
-<p align="center"><img src="public/screenshot.png" alt="Random Quote Generator showing a quote with copy and share buttons" width="800" /></p>
+<p align="center"><img src="public/screenshot.png" alt="Random Quote Generator screenshot" width="800" /></p>
 
 This app shows a random quote, types it out letter by letter, and lets you copy or
 share it in one click. I built it for the freeCodeCamp Front End Development Libraries
 certification, and it was my first React project. It has since moved to TypeScript, Bun
 and the Farm bundler, with the API key kept on the server.
-
-Live demo: [randomquotegenerator-psi.vercel.app](https://randomquotegenerator-psi.vercel.app/)
 
 <p align="right">(<a href="#readme-top">back to top</a>)</p>
 
@@ -194,18 +192,18 @@ Project link: [https://github.com/omunite215/FCC-Random-Quote-Generator](https:/
 
 ## Acknowledgments
 
-- [freeCodeCamp](https://www.freecodecamp.org/) for the project brief
-- [API Ninjas](https://api-ninjas.com/api/quotes) for the quotes
-- [React Bootstrap](https://react-bootstrap.netlify.app/) for the components
 - [Best README Template](https://github.com/othneildrew/Best-README-Template)
 - [Shields.io](https://shields.io)
 - [Img Shields](https://simpleicons.org) for tech-stack logos
+- [freeCodeCamp](https://www.freecodecamp.org/) for the project brief
+- [API Ninjas](https://api-ninjas.com/api/quotes) for the quotes
+- [React Bootstrap](https://react-bootstrap.netlify.app/) for the components
 
 <p align="right">(<a href="#readme-top">back to top</a>)</p>
 
 <div align="center">
   <br />
-  <img src="public/mylogo.png" alt="Om Patel logo" width="200" />
+  <img src="public/mylogo.png" alt="Random Quote Generator logo" width="200" />
   <p><sub>Built by Om Patel</sub></p>
 </div>
 
